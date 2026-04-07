@@ -1,0 +1,21 @@
+{
+  "name": "aggtest",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "express-flash": "^0.0.2",
+    "mongoose": "^9.4.1",
+    "nodemon": "^3.1.14"
+  }
+}
